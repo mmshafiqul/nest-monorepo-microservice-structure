@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json.schemastore.org/nest-cli",
+  "collection": "@nestjs/schematics",
+  "monorepo": true,
+  "root": ".",
+  "sourceRoot": "./src",
+  "compilerOptions": {
+    "webpack": true,
+    "tsConfigPath": "tsconfig.build.json",
+    "deleteOutDir": true,
+    "watchAssets": true
+  },
+  "projects": {
+    "service-user": {
+      "type": "application",
+      "root": "apps/service-user",
+      "entryFile": "main",
+      "sourceRoot": "apps/service-user/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/service-user/tsconfig.app.json"
+      }
+    },
+    "service-web": {
+      "type": "application",
+      "root": "apps/service-web",
+      "entryFile": "main",
+      "sourceRoot": "apps/service-web/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/service-web/tsconfig.app.json"
+      }
+    },
+    "common-dtos": {
+      "type": "library",
+      "root": "libs/common-dtos",
+      "entryFile": "index",
+      "sourceRoot": "libs/common-dtos/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/tsconfig.lib.json"
+      }
+    },
+    "common-utils": {
+      "type": "library",
+      "root": "libs/common-utils",
+      "entryFile": "index",
+      "sourceRoot": "libs/common-utils/src",
+      "compilerOptions": {
+        "tsConfigPath": "libs/tsconfig.lib.json"
+      }
+    }
+  }
+}

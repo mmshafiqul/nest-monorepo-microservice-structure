@@ -1,0 +1,12 @@
+{
+  "watch": [
+    "apps/service-web/src/**/*.ts",
+    "libs/**/*.ts"
+  ],
+  "ext": "ts,json",
+  "ignore": ["**/*.spec.ts"],
+  "exec": "ts-node -r tsconfig-paths/register apps/service-web/src/main.ts",
+  "env": {
+    "PORT": "3001"
+  }
+}
